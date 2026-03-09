@@ -1,0 +1,16 @@
+:root{
+    --dark: #010d44;
+    --medium: #031e94;
+    --light: #b2c0ff;
+    --green: #037c03;
+    --red: #b80404;
+    --bg: #f5f7fa;
+}
+
+*{
+    box-sizing: border-box; 
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
